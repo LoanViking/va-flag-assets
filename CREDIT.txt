@@ -1,0 +1,10 @@
+Option D2 flag footage
+Title: "Low Angle View of the National Flag of the United States Waving on a Pole"
+Source page: https://www.pexels.com/video/low-angle-view-of-the-national-flag-of-the-united-states-waving-on-a-pole-15049480/
+Original file: https://videos.pexels.com/video-files/15049480/15049480-uhd_3840_2160_60fps.mp4 (3840x2160, 60 fps, 15.1 s)
+License: Pexels License (free to use, commercial OK, attribution not required, modification allowed; you can't sell the unaltered clip or imply the people or brands shown endorse you). https://www.pexels.com/license/
+Edits: 3.0-12.0 s segment, mirrored so it flies to the right, rotated -3.9 deg to stand the pole upright, cropped, deep-blue sky keyed out, 1.2 s crossfade loop (7.8 s, 30 fps).
+Outputs: flag-loop.webm (VP9 with alpha, 640x602, 1.42 MB), flag-loop.mp4 (H.264 fallback, navy baked in + soft CSS mask, 0.77 MB), flag-poster.webp (still for reduced motion and no-JS, 52 KB).
+Hosting: these three files must be hosted somewhere; snippet.html points at the placeholder https://kp-preview.local/ (served from this folder only in the preview).
+
+F-22 photo: same as Option C (see /workspace/va-flag/pole-v2/CREDIT.txt), U.S. Air Force photo / Scott Wolfe, public domain.
